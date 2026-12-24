@@ -1,2 +1,0 @@
-# SmartSchool-Ethiopia
-SmartSchool Ethiopia
